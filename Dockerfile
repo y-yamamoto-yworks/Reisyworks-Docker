@@ -21,7 +21,7 @@ RUN sed -i -e 's/# ja_JP.UTF-8 UTF-8/ja_JP.UTF-8 UTF-8/' /etc/locale.gen && \
 ENV LANG ja_JP.UTF-8
 ENV LC_ALL ja_JP.UTF-8
 
-# Vasyworksプログラムが探しているパスにフォントのリンクを作成
+# Reisyworksプログラムが探しているパスにフォントのリンクを作成
 RUN mkdir -p /usr/share/fonts/ipa-gothic && \
     ln -s /usr/share/fonts/opentype/ipafont-gothic/ipag.ttf /usr/share/fonts/ipa-gothic/ipag.ttf
 
