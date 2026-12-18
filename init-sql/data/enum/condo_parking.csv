@@ -1,0 +1,5 @@
+"id","name","priority","is_attached","is_stopped"
+"0","不明","99","FALSE","FALSE"
+"10","有（無料）","10","TRUE","FALSE"
+"11","有（有料）","11","TRUE","FALSE"
+"20","無","20","FALSE","FALSE"

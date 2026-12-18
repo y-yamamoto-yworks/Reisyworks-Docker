@@ -1,0 +1,6 @@
+"id","name","priority","is_attached","is_stopped"
+"0","不明","99","FALSE","FALSE"
+"10","有（バイク不可）","10","TRUE","FALSE"
+"11","有（バイク可）","11","TRUE","FALSE"
+"12","有（大型バイク可）","12","TRUE","FALSE"
+"20","無","20","FALSE","FALSE"

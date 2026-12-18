@@ -1,0 +1,28 @@
+【ReisyworksDB】
+（ルートユーザ）Django Admin用 manage.py createsuperuser
+ID: root
+PWD: root1234
+is_company: ×
+is_company_admin: ×
+
+
+【ReisyworksMGR】
+（システム管理者）ReisyworkDBにて追加
+ID: Administrator
+PWD: guest1234
+is_company: 〇
+is_company_admin: 〇
+
+
+（本店管理者ユーザ）売買 太郎
+ID: t-baibai
+PWD: guest1234
+is_company: 〇
+is_company_admin: 〇
+
+（本店一般ユーザ）買取 一郎
+ID: i-kaitori
+PWD: guest1234
+is_company: 〇
+is_company_admin: ×
+

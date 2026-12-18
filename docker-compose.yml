@@ -1,0 +1,64 @@
+services:
+  # データベースのコンテナ
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: yworks
+      POSTGRES_PASSWORD: sXP_Rxk4w$
+      POSTGRES_DB: prop_db
+      TZ: Asia/Tokyo
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./init-sql:/init-sql
+      - postgres_data:/var/lib/postgresql/data
+
+  # 1. ReisyworksDB (Model)
+  property_model:
+    build: .
+    working_dir: /home/web/html/property_model
+    environment:
+      - DJANGO_SUPERUSER_PASSWORD=root1234
+    command: >
+      bash -c "
+      sleep 5 &&
+      python manage.py migrate &&
+      python manage.py createsuperuser --noinput --username root --email admin@example.com || true &&
+      python manage.py runserver 0.0.0.0:8080"
+    volumes:
+      - ./src:/home/web/html
+    ports:
+      - "8080:8080"
+    depends_on:
+      - db
+
+  # 2. ReisyworksMGR (Manager)
+  property_mgr:
+    build: .
+    working_dir: /home/web/html/property_mgr
+    command: python manage.py runserver 0.0.0.0:8081
+    volumes:
+      - ./src:/home/web/html
+      - ./reisyworks_data/media:/home/web/html/property_mgr/media
+      
+    ports:
+      - "8081:8081"
+    depends_on:
+      - db
+
+  # テストデータ自動投入用コンテナ
+  data_seeder:
+    image: postgres:16
+    depends_on:
+      - property_model
+    volumes:
+      - ./init-sql:/init-sql
+    environment:
+      PGPASSWORD: sXP_Rxk4w$
+    command: >
+      bash -c "
+      sleep 15 &&
+      psql -h db -U yworks -d prop_db -f /init-sql/prepare_data.sql"
+
+volumes:
+  postgres_data:

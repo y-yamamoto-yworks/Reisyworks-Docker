@@ -1,0 +1,5 @@
+"id","password","last_login","is_superuser","username","first_name","last_name","staff_id","email","is_company","is_company_admin","is_staff","is_active","date_joined"
+"1","pbkdf2_sha256$1000000$C2hGcBs1cW1lDoPCb3JAHm$XR5zJf7SdNeexU9eBeB+n+O5ZhL7hQgiSal2WfDQ6gE=","2026-11-22 12:13:42.799 +0900","true","root",,,"0","","false","false","true","true","2026-11-22 12:13:12.873 +0900"
+"2","pbkdf2_sha256$1000000$6HFnC5RdkdHlLh4O1ELcUk$cMq4TO9vfPffCOPl03r3SEAq3naPY07eBgClS6EpTs0=","2026-12-04 17:52:02.413 +0900","false","Administrator","Reisyworks","システム管理者","0","","true","true","false","true","2026-11-22 12:14:13.000 +0900"
+"3","pbkdf2_sha256$1000000$069HCQAOu7zlqdKmSbYYnl$kqBsVbSvo/P3JROM5vmZESKLuu5zieWKreu85lOz8sk=",,"false","t-baibai","太郎","売買","1","","true","true","false","true","2026-12-04 17:52:40.692 +0900"
+"4","pbkdf2_sha256$1000000$TnzhrXfpfjjBxnEN9pfrEV$6rnqn3kCIe/M9ZIT+A86rRW4M+AjGbi5RYXuLJMB31k=",,"false","i-kaitori","一郎","買取","2","","true","false","false","true","2026-12-04 17:53:40.841 +0900"

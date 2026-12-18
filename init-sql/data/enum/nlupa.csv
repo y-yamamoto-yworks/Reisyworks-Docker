@@ -1,0 +1,5 @@
+"id","name","priority","is_stopped"
+"0","不明","99","FALSE"
+"10","要","10","FALSE"
+"20","不要","20","FALSE"
+"30","届出中","30","FALSE"

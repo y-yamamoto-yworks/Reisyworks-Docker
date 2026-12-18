@@ -1,0 +1,8 @@
+"id","name","short_name","priority","is_land","is_house","is_condo","is_business","is_new","is_stopped"
+"0","不明","不明","99","FALSE","FALSE","FALSE","FALSE","FALSE","FALSE"
+"10","売土地","売土地","10","TRUE","FALSE","FALSE","FALSE","FALSE","FALSE"
+"20","売家(中古）","売家","20","FALSE","TRUE","FALSE","FALSE","FALSE","FALSE"
+"21","売家（新築）","売家","21","FALSE","TRUE","FALSE","FALSE","TRUE","FALSE"
+"30","分譲マンション（中古）","区分所有","30","FALSE","FALSE","TRUE","FALSE","FALSE","FALSE"
+"31","分譲マンション（新築）","区分所有","31","FALSE","FALSE","TRUE","FALSE","TRUE","FALSE"
+"40","事業用","事業用","40","FALSE","FALSE","FALSE","TRUE","FALSE","FALSE"

@@ -1,0 +1,5 @@
+"id","name","priority","is_stopped"
+"0","不明","99","FALSE"
+"10","済","10","FALSE"
+"20","無","20","FALSE"
+"30","申請中","30","FALSE"
