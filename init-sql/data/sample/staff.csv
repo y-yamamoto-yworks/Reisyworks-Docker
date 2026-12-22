@@ -1,4 +1,4 @@
-"id","department_id","first_name","last_name","post_name","priority","tel1","tel2","mail","created_at","is_stopped","is_deleted"
-"0","0","未入力","不明",,"999999",,,,"2026-01-01 12:00:00.000 +0900","true","false"
-"1","1","太郎","売買","課長","100","999-9999-9999","999-9999-9998","t-baibai@yworks-fudosan.com","2026-12-04 17:36:01.983 +0900","false","false"
-"2","1","一郎","買取","係長","110","888-8888-8888","888-8888-8887","i-kaitori@yworks-fudosan.com","2026-12-04 17:37:27.209 +0900","false","false"
+"id","department_id","first_name","last_name","post_name","priority","tel1","tel2","mail","is_publish_web","created_at","is_stopped","is_deleted"
+"0","0","未入力","不明",,"999999",,,,"false","2026-01-01 12:00:00.000 +0900","true","false"
+"1","1","太郎","売買","課長","100","999-9999-9999","999-9999-9998","t-baibai@yworks-fudosan.com","true","2026-12-04 17:36:01.983 +0900","false","false"
+"2","1","一郎","買取","係長","110","888-8888-8888","888-8888-8887","i-kaitori@yworks-fudosan.com","true","2026-12-04 17:37:27.209 +0900","false","false"
