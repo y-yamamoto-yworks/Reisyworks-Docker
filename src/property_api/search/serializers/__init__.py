@@ -1,0 +1,4 @@
+from .searched_property_location_serializer import SearchedPropertyLocationSerializer
+from .searched_property_picture_serializer import SearchedPropertyPictureSerializer
+from .searched_property_department_serializer import SearchedPropertyDepartmentSerializer
+from .searched_property_web_serializer import SearchedPropertyWebSerializer

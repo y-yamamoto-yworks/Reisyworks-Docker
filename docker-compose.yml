@@ -46,6 +46,20 @@ services:
     depends_on:
       - db
 
+  # 3. ReisyworksAPI
+  property_api:
+    build: .
+    working_dir: /home/web/html/property_api
+    command: python manage.py runserver 0.0.0.0:8082
+    volumes:
+      - ./src:/home/web/html
+      - ./reisyworks_data/media:/home/web/html/property_api/media
+      - ./reisyworks_data/api_cache:/home/web/html/property_api/static/cache
+    ports:
+      - "8082:8082"
+    depends_on:
+      - db
+
   # テストデータ自動投入用コンテナ
   data_seeder:
     image: postgres:16
