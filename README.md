@@ -24,6 +24,10 @@ Reisyworks（売買物件情報管理システム）をローカル環境で瞬�
    ```bash
    docker compose up -d --build
    ```
+   ※ 削除する場合は以下のコマンドを実行してください。
+   ```bash
+   docker compose down -v
+   ```
 4. 実行後、下記の要領で動作確認を行ってください。
    1) ReisyworksMGR（http://localhost:8081/）をブラウザで開く。
    2) ユーザID「t-baibai」パスワード「guest1234」でログインする。
